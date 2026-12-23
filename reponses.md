@@ -15,7 +15,7 @@ Site en ligne : https://<utilisateur>.github.io/atelier-devops/
 
 **b)** Un `push` sur `main` et l'ouverture/mise à jour d'une `pull_request` vers `main`.
 
-**c)** Durée du pipeline : **___ secondes** (à remplir). Un pipeline court donne un retour rapide : on corrige quand le code est encore frais en tête, et personne n'est tenté de le contourner.
+**c)** Durée du pipeline : **6 secondes** (à remplir). Un pipeline court donne un retour rapide : on corrige quand le code est encore frais en tête, et personne n'est tenté de le contourner.
 
 ## Exercice 3
 **a)** Le test « mentions » a échoué : `mention(12)` renvoyait « Passable » au lieu de « Assez bien » (valeur attendue : `"Assez bien"`).
